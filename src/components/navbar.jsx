@@ -1,27 +1,47 @@
 
 function Navbar() {
   return (
-    <nav className="bg-slate-900 text-white px-8 py-4 flex justify-between items-center">
+    <header className="h-20 bg-white shadow-sm px-8 flex items-center justify-between">
 
-      {/* University Name */}
-      <h2 className="text-2xl font-bold text-amber-400">
-        Bahar University
-      </h2>
+      {/* Search */}
+      <div className="w-80">
+        <input
+          type="text"
+          placeholder="Search courses..."
+          className="w-full bg-slate-100 rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500"
+        />
+      </div>
 
-      {/* Navigation Links */}
-      <ul className="flex gap-8">
-        <li className="hover:text-amber-400 cursor-pointer">Home</li>
-        <li className="hover:text-amber-400 cursor-pointer">Courses</li>
-        <li className="hover:text-amber-400 cursor-pointer">About</li>
-        <li className="hover:text-amber-400 cursor-pointer">Contact</li>
-      </ul>
+      {/* Right Section */}
+      <div className="flex items-center gap-6">
 
-      {/* Login Button */}
-      <button className="bg-amber-500 hover:bg-amber-600 text-white px-5 py-2 rounded-lg">
-        Login
-      </button>
+        {/* Notifications */}
+        <button className="text-xl hover:text-blue-600">
+          🔔
+        </button>
 
-    </nav>
+        {/* Student Profile */}
+        <div className="flex items-center gap-3">
+
+          <div className="w-11 h-11 bg-blue-100 rounded-full flex items-center justify-center text-blue-700 font-bold">
+            BA
+          </div>
+
+          <div>
+            <h3 className="font-semibold text-slate-800">
+              Bahar Azizi
+            </h3>
+
+            <p className="text-sm text-slate-500">
+              Student
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </header>
   );
 }
 
