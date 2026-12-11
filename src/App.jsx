@@ -1,9 +1,9 @@
 
 import Navbar from "./components/Navbar";
-import CourseCard from "./components/CourseCard";
+import CourseCard from "./components/Coursecard";
 import Footer from "./components/Footer";
-import Home from "../src/pages/home";
-import Dashboard from "../src/pages/dashboard";
+import Home from "./pages/Home";
+import Dashboard from "./pages/Dashboard";
 
 function App() {
   return (
